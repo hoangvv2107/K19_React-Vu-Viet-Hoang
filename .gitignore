@@ -1,0 +1,15 @@
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local database files and data dump
+/db/*
+!/db/.gitkeep
+/topcv.sql
